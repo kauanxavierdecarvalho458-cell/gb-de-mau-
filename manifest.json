@@ -1,0 +1,25 @@
+{
+  "name": "GB de Mauá — Simulador de Bombeiros 3D",
+  "short_name": "GB de Mauá",
+  "description": "Simulador de Bombeiros 3D brasileiro com multiplayer online para até 5 amigos.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0d11",
+  "theme_color": "#d5141c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
